@@ -1,286 +1,357 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohammad Arkan – Resume</title>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    body {
-      font-family: 'Source Sans 3', 'Source Sans Pro', sans-serif;
-      font-size: 14px;
-      color: #111;
-      max-width: 860px;
-      margin: 40px auto;
-      padding: 0 30px;
-      line-height: 1.5;
-    }
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Mohammad Arkan – Resume</title>
+      <link
+         href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap"
+         rel="stylesheet"
+      />
+      <style>
+         body {
+            font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+            font-size: 14px;
+            color: #111;
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 0 30px;
+            line-height: 1.5;
+         }
 
-    header {
-      text-align: center;
-      margin-bottom: 10px;
-    }
+         header {
+            text-align: center;
+            margin-bottom: 10px;
+         }
 
-    h1 {
-      font-size: 28px;
-      margin: 0 0 4px 0;
-    }
+         h1 {
+            font-size: 28px;
+            margin: 0 0 1px 0;
+         }
 
-    .subtitle {
-      font-size: 14px;
-      color: #444;
-      margin-bottom: 6px;
-    }
+         .subtitle {
+            font-size: 14.5px;
+            color: #444;
+            margin-bottom: 6px;
+         }
 
-    .contact {
-      font-size: 13px;
-      color: #333;
-      margin-bottom: 6px;
-    }
+         .contact {
+            font-size: 13px;
+            color: #333;
+            margin-bottom: 6px;
+         }
 
-    .contact a {
-      color: #333;
-      text-decoration: none;
-    }
+         .contact a {
+            color: #333;
+            text-decoration: none;
+         }
 
-    h2 {
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 4px;
-      margin: 20px 0 10px 0;
-    }
+         h2 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 4px;
+            margin: 20px 0 10px 0;
+         }
 
-    /* ✅ Skills styling */
-    .skills {
-      font-size: 13.5px;
-      line-height: 1.8;
-    }
+         .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+         }
 
-    .skills span::after {
-      content: " · ";
-    }
+         .exp-company {
+            font-weight: bold;
+            font-size: 14px;
+         }
 
-    .skills span:last-child::after {
-      content: "";
-    }
+         .exp-company a {
+            color: #111;
+            text-decoration: none;
+         }
 
-    .exp-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
+         .exp-location {
+            font-size: 13px;
+            color: #555;
+         }
 
-    .exp-company {
-      font-weight: bold;
-      font-size: 14px;
-    }
+         .exp-role {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #444;
+            margin: 2px 0 8px 0;
+         }
 
-    .exp-company a {
-      color: #111;
-      text-decoration: none;
-    }
+         ul {
+            margin: 0 0 8px 0;
+            padding-left: 20px;
+         }
 
-    .exp-location {
-      font-size: 13px;
-      color: #555;
-    }
+         ul li {
+            font-size: 13.5px;
+            margin-bottom: 4px;
+         }
 
-    .exp-role {
-      display: flex;
-      justify-content: space-between;
-      font-size: 13px;
-      color: #444;
-      margin: 2px 0 8px 0;
-    }
+         .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+         }
 
-    ul {
-      margin: 0 0 8px 0;
-      padding-left: 20px;
-    }
+         .project-name {
+            font-weight: bold;
+            font-size: 14px;
+         }
 
-    ul li {
-      font-size: 13.5px;
-      margin-bottom: 4px;
-    }
+         .project-name a {
+            color: #111;
+            text-decoration: none;
+            font-weight: normal;
+            font-size: 13px;
+         }
 
-    .project-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
+         .project-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #444;
+            margin: 2px 0 8px 0;
+         }
 
-    .project-name {
-      font-weight: bold;
-      font-size: 14px;
-    }
+         .languages {
+            font-size: 13.5px;
+         }
 
-    .project-name a {
-      color: #111;
-      text-decoration: none;
-      font-weight: normal;
-      font-size: 13px;
-    }
+         .skills p {
+            font-size: 13.5px;
+            margin: 0 0 6px 0;
+         }
 
-    .project-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 13px;
-      color: #444;
-      margin: 2px 0 8px 0;
-    }
+         .skills strong {
+            font-weight: 700;
+         }
 
-    .languages {
-      font-size: 13.5px;
-    }
-  </style>
-</head>
-<body>
+         ul li a {
+            color: #111;
+            text-decoration: none;
+         }
+      </style>
+   </head>
+   <body>
+      <header>
+         <h1>BACKEND ENGINEER</h1>
+         <div class="subtitle">Mohammad Arkan</div>
+         <div class="contact">
+            +880 1614420387 ·
+            <a href="mailto:mdarkanurl@gmail.com">mdarkanurl@gmail.com</a> ·
+            <a href="https://mdarkanurl.github.io" target="_blank"
+               >https://mdarkanurl.github.io</a
+            >
+            · Chattogram, Bangladesh
+         </div>
+      </header>
 
-  <header>
-    <h1>MOHAMMAD ARKAN</h1>
-    <div class="subtitle">Backend Developer | TypeScript</div>
-    <div class="contact">
-      +880 1614420387 ·
-      <a href="mailto:mdarkanurl@gmail.com">mdarkanurl@gmail.com</a> ·
-      <a href="https://linkedin.com/in/thearkan" target="_blank">linkedin.com/in/thearkan</a> ·
-      Chattogram, Bangladesh
-    </div>
-  </header>
+      <h2>Summary</h2>
+      <p>
+         Backend Engineer with over 2 years of hands-on experience in
+         TypeScript, Go, and LLM integration, plus internship experience
+         improving performance and reliability. Eager to help build systems in a
+         fast-moving team, with skills in AI integration, APIs, distributed
+         systems, and databases.
+      </p>
 
-  <h2>Summary</h2>
-  <p>With over 2 years of experience, I build scalable backend systems using Node.js and TypeScript. I design and deploy microservices and event-driven systems, improving system performance and reliability by up to 30% through database optimization, efficient architectures, and automation.</p>
+      <!-- rest of your code stays unchanged -->
+      <h2>Experience</h2>
 
-  <h2>Skills</h2>
-  <div class="skills">
-    <!-- Language -->
-    <span>TypeScript</span>
-    <span>Node.js</span>
-    <span>Express.js</span>
-    <span>NestJS</span>
-    <span>SQL</span>
-    <span>Bash Script</span>
-    <span>HTML</span>
-
-    <!-- version controlle -->
-    <span>Git</span>
-    <span>GitHub</span>
-
-    <!-- Database -->
-    <span>PostgreSQL</span>
-    <span>MongoDB</span>
-    <span>Redis</span>
-    <span>Prisma</span>
-    <span>Drizzle</span>
-
-    <!-- APIs and Auth -->
-    <span>REST API</span>
-    <span>OAuth</span>
-    <span>JWT</span>
-    <span>Authentication</span>
-    <span>Authorization</span>
-    <span>Better-Auth</span>
-    <span>Rate-Limit</span>
-
-    <!-- Tools -->
-    <span>RabbitMQ</span>
-    <span>Docker</span>
-    <span>Linux</span>
-
-    <!-- devops -->
-    <span>GCP</span>
-    <span>CI/CD pipeline</span>
-
-    <!-- Testing -->
-    <span>Jest</span>
-    <span>Supertest</span>
-    <span>Integration Testing</span>
-    <span>Unit Testing</span>
-    <span>Logging</span>
-
-    <!-- Architectural Patterns -->
-    <span>Microservices</span>
-    <span>Event-Driven Systems</span>
-  </div>
-
-  <!-- rest of your code stays unchanged -->
-   <h2>Experience</h2>
-
-  <div class="exp-header">
-    <span class="exp-company"><a href="https://salondesk.store" target="_blank">Drakilo</a> &nbsp; <span style="font-weight:normal;font-size:13px;"><a href="https://salondesk.store" target="_blank">https://salondesk.store</a></span></span>
-    <span class="exp-location">Dhaka, Bangladesh</span>
-  </div>
-  <div class="exp-role">
-    <span>Backend Engineer - Internship</span>
-    <span>03/2026 - 05/2026</span>
-  </div>
-  <!-- <p style="font-size:13px;color:#444;margin:0 0 8px 0;">Drakilo is a cloud-based SaaS platform that provides POS, inventory, and business management tools to help companies manage operations efficiently.</p> -->
-  <ul>
-    <li>Redesigned the authentication system using BetterAuth, improving security and maintainability; implemented rate limiting, database indexing, and query optimizations to enhance performance and prevent abuse.</li>
-    <li>Developed and maintained a suite of Node.js microservices, increasing system efficiency and scalability by 20% across business functions.</li>
-    <li>Designed and implemented backend services from scratch to production using best practices, robust error handling, and comprehensive test coverage.</li>
-    <li>Reviewed and refactored legacy code to improve maintainability and software quality, reducing critical bugs by 25%.</li>
-    <li>Collaborated with the frontend team to design and implement APIs, ensuring smooth integration and reliable communication between services, boosting team productivity by 15%.</li>
-    <li>Identified and resolved hidden data patterns, contributing to improved system architecture and performance.</li>
-  </ul>
-
-  <h2>Projects</h2>
-
-  <div class="project-header">
-    <span class="project-name">ShobApp24 &nbsp; <a href="https://github.com/mdarkanurl/ShobApp24" target="_blank">https://github.com/mdarkanurl/ShobApp24</a></span>
-    <span class="exp-location">Dhaka, Bangladesh</span>
-  </div>
-  <div class="project-meta">
-    <span>The GitHub Automation Platform for Developers. Think n8n, but built specifically for GitHub.</span>
-    <span>03/2026 - 06/2026</span>
-  </div>
-  <ul>
-    <li>Architected and developed a multi-tenant GitHub automation SaaS using Node.js, TypeScript, NestJS, PostgreSQL, RabbitMQ, and Redis.</li>
-    <li>Built an event-driven webhook processing system supporting 17+ GitHub event types through asynchronous RabbitMQ workers, handling up to 1,000 events per minute.</li>
-    <li>Implemented Stripe subscription management, plan-based access control, Redis rate limiting, webhook verification, and secure tenant isolation.</li>
-    <li>Designed and deployed an automated CI/CD pipeline using GitHub Actions, Docker and GCP with health checks and automatic rollback support.</li>
-    <li>Wrote 587+ unit and end-to-end tests using Jest and Supertest, improving platform reliability and maintainability.</li>
-  </ul>
-
-  <div class="project-header">
-    <span class="project-name">DeshCode &nbsp; <a href="https://github.com/mdarkanurl/DeshCode" target="_blank">https://github.com/mdarkanurl/DeshCode</a></span>
-    <span class="exp-location">Dhaka, Bangladesh</span>
-  </div>
-  <div class="project-meta">
-    <span>LeetCode-style coding platform with secure Docker sandbox execution, real-time leaderboards, and event-driven microservices.</span>
-    <span>07/2025 - 10/2025</span>
-  </div>
-  <ul>
-    <li>Built a LeetCode-style online judge platform using Node.js, TypeScript, Express, and PostgreSQL with a microservices architecture.</li>
-    <li>Implemented secure code execution using Docker sandboxes with automated tests, timeouts, and resource isolation.</li>
-    <li>Designed an event-driven system using RabbitMQ, Kafka, and Debezium (CDC) to process submissions and update results asynchronously.</li>
-    <li>Developed real-time contest leaderboards using Redis sorted sets, ensuring fast ranking updates with persistent storage in PostgreSQL.</li>
-  </ul>
-
-  <div style="display: flex; gap: 24px; margin-top: 20px;">
-  <div style="flex: 0.85;">
-    <h2>Language &amp; Soft Skills</h2>
-    <ul>
-      <li>English (Fluent), Bangla (Native)</li>
-      <li>Remote Collaboration, Problem-Solving</li>
-      <li>Adaptability, Accountability</li>
-    </ul>
-  </div>
-  
-  <div style="flex: 1.15;">
-    <h2>Education</h2>
-    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-      <div>
-        <div class="exp-company">Banskhali Government Bangabandhu High School</div>
-        <div style="font-size: 13px; color: #444; margin-top: 2px;">Secondary School Certificate (SSC) — GPA: 3.56 / 5.00</div>
+      <div class="exp-header">
+         <span class="exp-company"
+            ><a href="https://salondesk.store" target="_blank">Drakilo</a>
+            &nbsp;
+            <span style="font-weight: normal; font-size: 13px"
+               ><a href="https://salondesk.store" target="_blank"
+                  >https://salondesk.store</a
+               ></span
+            ></span
+         >
+         <span class="exp-location">Dhaka, Bangladesh</span>
       </div>
-      <div style="text-align: right; font-size: 13px; color: #555; white-space: nowrap; margin-left: 12px;">
-        <div>Chattogram, Bangladesh</div>
-        <div>01/2019 - 01/2024</div>
+      <div class="exp-role">
+         <span>Backend Engineer - Internship</span>
+         <span>03/2026 - 05/2026</span>
       </div>
-    </div>
-  </div>
-  </div>
-</body>
+      <!-- <p style="font-size:13px;color:#444;margin:0 0 8px 0;">Drakilo is a cloud-based SaaS platform that provides POS, inventory, and business management tools to help companies manage operations efficiently.</p> -->
+      <ul>
+         <li>
+            Built a feature to answer user questions, eliminating 16 hours of
+            manual work per day.
+         </li>
+         <li>
+            Optimized database queries and API endpoints, reducing page load
+            latency by 22% for 11K+ weekly active users.
+         </li>
+         <li>
+            Moved long-running LLM inference and document-embedding jobs to
+            asynchronous worker queues, preventing API gateway timeouts.
+         </li>
+         <li>
+            Automated CI/CD testing and deployment pipelines via GitHub Actions,
+            cutting release cycles from 3 hours to 20 minutes.
+         </li>
+      </ul>
+
+      <h2>Projects</h2>
+
+      <div class="project-header">
+         <span class="project-name"
+            >JanoLuck &nbsp;
+            <a href="https://github.com/mdarkanurl/JanoLuck" target="_blank"
+               >https://github.com/mdarkanurl/JanoLuck</a
+            ></span
+         >
+         <span class="exp-location">Dhaka, Bangladesh</span>
+      </div>
+      <div class="project-meta">
+         <span
+            >An AI-powered CLI app for personalized life predictions and
+            interactive conversations.</span
+         >
+         <span>10/2026 - 11/2026</span>
+      </div>
+      <ul>
+         <li>
+            Architected a Go backend with separate API and worker services,
+            implementing event-driven processing with Apache Kafka, 13 messaging
+            topics, and a transactional outbox pattern for reliable event
+            delivery.
+         </li>
+         <li>
+            Integrated OpenRouter LLMs for SSE-based response streaming,
+            1,536-dimensional embeddings, pgvector semantic retrieval,
+            AI-powered conversation summarization, and content moderation.
+         </li>
+         <li>
+            Implemented custom JWT authentication with refresh-token rotation,
+            Redis-backed session revocation and rate limiting, and built 8
+            asynchronous workers with retry mechanisms and dead-letter queues.
+         </li>
+      </ul>
+
+      <div class="project-header">
+         <span class="project-name"
+            >ShobApp24 &nbsp;
+            <a href="https://github.com/mdarkanurl/ShobApp24" target="_blank"
+               >https://github.com/mdarkanurl/ShobApp24</a
+            ></span
+         >
+         <span class="exp-location">Dhaka, Bangladesh</span>
+      </div>
+      <div class="project-meta">
+         <span
+            >The GitHub Automation Platform for Developers. Inspired by n8n, but
+            built specifically for GitHub.</span
+         >
+         <span>03/2026 - 06/2026</span>
+      </div>
+      <ul>
+         <li>
+            Architected and developed a multi-tenant GitHub automation SaaS
+            using Node.js, TypeScript, NestJS, PostgreSQL, RabbitMQ, and Redis.
+         </li>
+         <li>
+            Built an event-driven webhook processing system supporting 17+
+            GitHub event types through asynchronous RabbitMQ workers, handling
+            up to 1,000 events per minute.
+         </li>
+         <li>
+            Implemented Stripe subscription management, plan-based access
+            control, Redis rate limiting, webhook verification, and secure
+            tenant isolation.
+         </li>
+         <li>
+            Designed and deployed an automated CI/CD pipeline using GitHub
+            Actions, Docker and GCP with health checks and automatic rollback
+            support.
+         </li>
+         <li>
+            Wrote 587+ unit and end-to-end tests using Jest and Supertest,
+            improving platform reliability and maintainability.
+         </li>
+      </ul>
+
+      <h2>Skills</h2>
+      <div class="skills">
+         <p>
+            <strong>Languages &amp; Markup:</strong> TypeScript, JavaScript, Go,
+            SQL, HTML
+         </p>
+         <p>
+            <strong>AI &amp; LLM Integration:</strong> Prompt Engineering, AI
+            Agents & Tool Calling, Vector Embeddings & Semantic Search, Context
+            Management, OpenRouter
+         </p>
+         <p>
+            <strong>Backend &amp; Architecture:</strong> Node.js, Bun, NestJS,
+            Express.js, HonoJS, REST APIs, Microservices, Event-Driven Systems,
+            RabbitMQ, Kafka, OAuth 2.0, JWT,
+         </p>
+         <p>
+            <strong>Databases &amp; Data Tools:</strong> PostgreSQL, MongoDB,
+            pgvector, Redis, Prisma, Drizzle ORM, sqlC, Goose
+         </p>
+         <p>
+            <strong>DevOps, Cloud &amp; Testing:</strong> Docker, GCP, Linux,
+            Git, GitHub, CI/CD Pipelines, Jest, Supertest, Unit &amp;
+            Integration Testing, Logging
+         </p>
+      </div>
+
+      <div style="display: flex; gap: 24px; margin-top: 20px">
+         <div style="flex: 0.85">
+            <h2>Language &amp; Writing</h2>
+            <ul>
+               <li>English (Fluent), Bangla (Native)</li>
+               <li>
+                  Medium:
+                  <a href="https://mdarkanurl.medium.com" target="_blank"
+                     >https://mdarkanurl.medium.com</a
+                  >
+               </li>
+            </ul>
+         </div>
+
+         <div style="flex: 1.15">
+            <h2>Education</h2>
+            <div
+               style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+               "
+            >
+               <div>
+                  <div class="exp-company">
+                     Banskhali Government High School
+                  </div>
+                  <div style="font-size: 13px; color: #444; margin-top: 2px">
+                     Secondary School Certificate (SSC) — GPA: 3.56 / 5.00
+                  </div>
+               </div>
+               <div
+                  style="
+                     text-align: right;
+                     font-size: 13px;
+                     color: #555;
+                     white-space: nowrap;
+                     margin-left: 12px;
+                  "
+               >
+                  <div>Chattogram, Bangladesh</div>
+                  <div>01/2019 - 01/2024</div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </body>
 </html>
